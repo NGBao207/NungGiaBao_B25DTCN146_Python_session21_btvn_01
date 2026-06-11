@@ -1,0 +1,9 @@
+2026-06-11 21:56:56,153 - ERROR - InvalidAmountError: Attempted to process -1 VND.
+2026-06-11 21:57:01,994 - INFO - Deposit successful: +10000000 VND. Current Balance: 10000000
+2026-06-11 21:57:22,538 - INFO - Transfer successful: -20000 VND to 1234567890. Current Balance: 9980000
+2026-06-11 21:57:28,901 - INFO - Deposit successful: +10000000000 VND. Current Balance: 10009980000
+2026-06-11 21:58:13,436 - WARNING - High value transaction detected: 1000000000 VND to 0987654321
+2026-06-11 21:58:13,437 - INFO - Transfer successful: -1000000000 VND to 0987654321. Current Balance: 9009980000
+2026-06-11 21:58:53,504 - INFO - Balance checked. Current Balance: 9009980000
+2026-06-11 21:59:02,598 - ERROR - InvalidAmountError: Attempted to process -1 VND.
+2026-06-11 21:59:06,008 - INFO - System shutdown.
